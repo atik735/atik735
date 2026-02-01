@@ -14,8 +14,8 @@
 - 💬 **Ask me about**: #JavaScript #ReactJs #Firebase #MongoDB
 - 📚 Currently I am exploring and learning NEXT.JS
 - 🎓 CSE student with medium experience in frontend and currently learning backend to become a full stack web developer
-- 📫 **Email:** atikh01003@gmail.com
-- 🌐 **Portfolio:** Coming Soon
+- 📫 **Email:** dev.atikhassan1@gmail.com
+- 🌐 **Portfolio:** https://atiksportfolio.netlify.app/
 - 📍 **Location:** Jashore,Khulna,Bangladesh
 
 ---
